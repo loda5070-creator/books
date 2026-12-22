@@ -74,12 +74,6 @@ ul.inside li{margin:8px 0}
 .shot{display:block;margin:12px 0}
 .shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
 .prev-note{font-size:13.5px;color:var(--mut);margin:0 0 6px}
-.shots{display:block}
-@media (max-width:560px){
-  .shots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:2px 0 10px}
-  .shot{flex:0 0 auto;margin:0;scroll-snap-align:start}
-  .shot img{width:620px;max-width:none}
-}
 </style>
 </head>
 <body>
@@ -94,12 +88,10 @@ ul.inside li{margin:8px 0}
 <div class="meta"><span class="chip">١٥ درس</span><span class="chip">٤ وحدات</span><span class="chip">٦٥ صفحة مذكرة</span><span class="chip">بنك ١٢٠ سؤال</span><span class="chip">مراجعة نهائية</span></div>
 <div class="card">
   <h2>معاينة من جوه المذكرة</h2>
-  <p class="prev-note">٣ صفحات حقيقية من المذكرة — اسحب الصور لجنب، واضغط على أي صورة تشوفها بحجمها.</p>
-  <div class="shots">
+  <p class="prev-note">٣ صفحات حقيقية من المذكرة — اضغط على أي صورة تفتحها بحجم كامل وتقرأها.</p>
   <a class="shot" href="./books-preview-1.jpg" target="_blank" rel="noopener"><img src="./books-preview-1.jpg" alt="غلاف مذكرة التاريخ" loading="lazy"></a>
   <a class="shot" href="./books-preview-2.jpg" target="_blank" rel="noopener"><img src="./books-preview-2b.jpg" alt="فهرس المذكرة" loading="lazy"></a>
   <a class="shot" href="./books-preview-3.jpg" target="_blank" rel="noopener"><img src="./books-preview-3b.jpg" alt="صفحة من درس ١٠" loading="lazy"></a>
-  </div>
   <a class="cta sample" href="./history-sample.pdf" target="_blank" rel="noopener">شوف الـ٥ صفحات كاملة</a>
 </div>
 
