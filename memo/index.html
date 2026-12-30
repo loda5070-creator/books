@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مذكرة التاريخ — أولى ثانوي ترم أول</title>
+<meta name="description" content="مذكرة التاريخ لأولى ثانوي: وحدتان، ٩ دروس، بنك ٧٢ سؤال، مراجعة نهائية. اقرأ ١٦ صفحة مجانًا.">
+<meta name="theme-color" content="#0F6F6A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14201f;--muted:#5b6b69;--line:#e3e9e8;--bg:#ffffff;--card:#f5f8f7;--accent:#0F6F6A;--accent-d:#0b5651;--warn:#b4451f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:Cairo,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.75}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 40px}
+a{color:var(--accent);text-decoration:none}
+.banner{background:#fff4e5;color:#7a4a06;font-size:13px;text-align:center;padding:8px 12px;border-bottom:1px solid #f2dfc0}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0 6px}
+.brand{font-weight:800;font-size:15px;color:var(--accent)}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+h1{font-size:26px;line-height:1.4;margin:10px 0 6px;font-weight:800}
+.sub{color:var(--muted);font-size:15px;margin:0 0 14px}
+.exam{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;margin-bottom:16px}
+.exam b{color:var(--accent)}
+.pricebox{border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price .now{font-size:34px;font-weight:800;color:var(--accent)}
+.price .cur{font-size:16px;font-weight:700;color:var(--accent)}
+.price .then{font-size:14px;color:var(--muted)}
+.price .old{font-size:15px;color:var(--muted);text-decoration:line-through}
+.meta{font-size:13.5px;color:var(--muted);margin-top:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:14px;border:1px solid transparent;font-family:inherit;font-size:17px;font-weight:700;cursor:pointer;padding:10px 14px;margin-top:12px;text-align:center}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:active{background:var(--accent-d)}
+.btn.ghost{background:#fff;color:var(--accent);border-color:var(--accent)}
+.btn.wa{background:#1faa53;color:#fff}
+.btn.small{min-height:44px;font-size:15px;width:auto;padding:0 18px;margin:0}
+h2{font-size:19px;margin:26px 0 10px;font-weight:800}
+ul.inside{list-style:none;padding:0;margin:0}
+ul.inside li{position:relative;padding:9px 30px 9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+ul.inside li:before{content:"✓";position:absolute;right:4px;top:9px;color:var(--accent);font-weight:800}
+.unit{margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.unit .uh{background:var(--card);padding:10px 14px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.unit .uh span{font-size:12.5px;color:var(--muted);font-weight:400}
+.lesson{display:flex;align-items:center;gap:10px;padding:11px 14px;border-top:1px solid var(--line);font-size:15px}
+.lesson .t{flex:1}
+.lesson .p{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.lock{width:18px;height:18px;flex:0 0 18px;opacity:.55}
+.free .lock{opacity:1}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:10px 44px 10px 0;font-size:15.5px}
+.steps li:before{content:counter(s);position:absolute;right:0;top:10px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.note{background:var(--card);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--muted);margin-top:14px}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center}
+/* reader */
+.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 0;z-index:5}
+.bar .in{max-width:640px;margin:0 auto;padding:0 12px;display:flex;align-items:center;gap:10px}
+.bar .pg{font-size:13.5px;color:var(--muted);flex:1;text-align:center}
+.iconbtn{background:var(--card);border:1px solid var(--line);border-radius:10px;min-width:44px;height:40px;display:flex;align-items:center;justify-content:center;font-family:inherit;font-size:15px;color:var(--ink);cursor:pointer}
+.prog{height:4px;background:var(--line)}
+.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}
+.page{margin:10px auto;max-width:640px;padding:0 10px}
+.page img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line);background:#fff}
+.pager{display:flex;gap:10px;max-width:640px;margin:0 auto 18px;padding:0 16px}
+.pager .btn{margin:0}
+/* unlock */
+.field{width:100%;min-height:56px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font-family:inherit;font-size:19px;letter-spacing:1.5px;text-align:center;text-transform:uppercase;background:#fff;color:var(--ink)}
+.field:focus{outline:none;border-color:var(--accent)}
+.status{min-height:26px;font-size:14.5px;margin-top:10px;text-align:center}
+.status.err{color:var(--warn)}
+.status.ok{color:var(--accent);font-weight:700}
+#bookFrame{width:100%;height:70vh;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<div id="previewBanner" class="banner">نسخة تجريبية للمراجعة — المحتوى الكامل لسه ما اتحمّلش</div>
+
+<!-- ============ HOME ============ -->
+<div id="s-home">
+<div class="wrap">
+  <header class="top">
+    <div class="brand">محمد علي<small>مذكرات ومراجعات</small></div>
+    <a class="btn small ghost" href="#" onclick="show('unlock');return false">عندي كود</a>
+  </header>
+
+  <h1>مذكرة التاريخ — أولى ثانوي<br>الترم الأول</h1>
+  <p class="sub">«مصر الحضارة — حضارة مصر والعالم القديم» · وحدتان · ٩ دروس · ١٥٤ صفحة</p>
+
+  <div class="exam">
+    <div>امتحانات نصف العام تبدأ <b>٩ يناير</b> — ويوم التاريخ بيختلف من محافظة لمحافظة، شوف جدول مدرستك.</div>
+  </div>
+
+  <div class="pricebox">
+    <div class="price">
+      <span class="now">٣٥</span><span class="cur">جنيه</span>
+      <span class="then">لأول ١٠ نسخ · بعدها <span class="old">٤٩</span></span>
+    </div>
+    <div class="meta">الدفع فودافون كاش · الملف PDF بيوصلك على واتساب نفس اليوم · العينة ١٦ صفحة مجانًا</div>
+    <button class="btn primary" onclick="openReader()">اقرأ ١٦ صفحة مجانًا</button>
+    <button class="btn ghost" onclick="show('pay')">إزاي أشتري وأفتح المذكرة</button>
+  </div>
+
+  <h2>المذكرة فيها إيه؟</h2>
+  <ul class="inside">
+    <li>شرح الـ ٩ دروس بترتيب كتاب الوزارة — نفس ترتيب العناوين</li>
+    <li>تعريفات ومصطلحات وجداول مقارنة تجمع الفروق في مكان واحد</li>
+    <li>خريطة ذهنية لكل درس في صفحة واحدة</li>
+    <li>أخطاء شائعة وفخاخ الامتحان، واللي بيتسأل أكتر</li>
+    <li>تدريب ٣ أسئلة بعد كل درس بإجاباته</li>
+    <li>بنك ٧٢ سؤال بإجاباتها + امتحانات بوقت + مراجعة نهائية ١٢ صفحة</li>
+  </ul>
+
+  <h2>الفهرس</h2>
+  <div id="index"></div>
+
+  <h2>إزاي تشتري</h2>
+  <ol class="steps">
+    <li>حوّل المبلغ فودافون كاش على <b dir="ltr">01281026339</b> باسم محمد علي</li>
+    <li>ابعت رقم العملية على واتساب</li>
+    <li>يوصلك كود التفعيل، تكتبه في التطبيق فتفتح المذكرة كاملة على موبايلك</li>
+  </ol>
+  <a class="btn wa" id="waHome" href="#" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+
+  <footer>
+    المحتوى تعليمي وبيتبع ترتيب المنهج الرسمي، ومش تابع لأي مدرسة أو جهة حكومية.<br>
+    محمد علي · فودافون كاش <span dir="ltr">01281026339</span>
+  </footer>
+</div>
+</div>
+
+<!-- ============ READER ============ -->
+<div id="s-reader" class="hidden">
+  <div class="bar"><div class="in">
+    <button class="iconbtn" onclick="show('home')">رجوع</button>
+    <div class="pg" id="pgLabel">صفحة ١ من ١٦</div>
+    <button class="iconbtn" onclick="show('pay')">اشتري</button>
+  </div></div>
+  <div class="prog"><i id="progBar"></i></div>
+  <div class="page"><img id="pgImg" alt="صفحة من العينة المجانية"></div>
+  <div class="pager">
+    <button class="btn ghost" id="prevBtn" onclick="step(-1)">السابق</button>
+    <button class="btn primary" id="nextBtn" onclick="step(1)">التالي</button>
+  </div>
+  <div class="wrap">
+    <div class="note" id="readerNote">العينة ١٦ صفحة من ١٥٤. باقي الدروس بنفس الطريقة جوه النسخة الكاملة — نفس الشرح، نفس الخرائط، نفس التدريبات.</div>
+    <button class="btn primary" onclick="show('pay')">افتح المذكرة كاملة</button>
+  </div>
+</div>
+
+<!-- ============ PAY / HOW ============ -->
+<div id="s-pay" class="hidden">
+<div class="wrap">
+  <header class="top"><div class="brand">خطوات الشراء</div><a class="btn small ghost" href="#" onclick="show('home');return false">رجوع</a></header>
+  <h1 style="font-size:22px">٣ خطوات وتفتح المذكرة</h1>
+  <div class="pricebox">
+    <div class="price"><span class="now">٣٥</span><span class="cur">جنيه</span><span class="then">لأول ١٠ نسخ · بعدها ٤٩</span></div>
+    <div class="meta">فودافون كاش على <b dir="ltr">01281026339</b> باسم محمد علي</div>
+  </div>
+  <ol class="steps">
+    <li>حوّل المبلغ فودافون كاش على <b dir="ltr">01281026339</b></li>
+    <li>ابعت سكرين التحويل أو رقم العملية على واتساب</li>
+    <li>يوصلك كود التفعيل — اكتبه في خانة الكود وهتلاقي المذكرة كاملة على موبايلك</li>
+  </ol>
+  <a class="btn wa" id="waPay" href="#" target="_blank" rel="noopener">ابعت رقم العملية على واتساب</a>
+  <button class="btn ghost" onclick="show('unlock')">عندي كود — افتح المذكرة</button>
+  <div class="note">الكود بيشتغل على الموبايل اللي بتفعّله عليه ويفضل مفتوح. لو غيّرت الموبايل كلّمنا على واتساب.</div>
+</div>
+</div>
+
+<!-- ============ UNLOCK ============ -->
+<div id="s-unlock" class="hidden">
+<div class="wrap">
+  <header class="top"><div class="brand">تفعيل المذكرة</div><a class="btn small ghost" href="#" onclick="show('home');return false">رجوع</a></header>
+  <h1 style="font-size:22px">عندك كود التفعيل؟</h1>
+  <p class="sub">الكود بيوصلك على واتساب بعد ما تبعت رقم عملية فودافون كاش.</p>
+  <input class="field" id="codeInput" placeholder="TRH-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" dir="ltr">
+  <button class="btn primary" id="unlockBtn" onclick="doUnlock()">افتح المذكرة</button>
+  <div class="status" id="unlockStatus"></div>
+  <a class="btn ghost" id="waHelp" href="#" target="_blank" rel="noopener">الكود ما وصلنيش — كلّمنا</a>
+</div>
+</div>
+
+<!-- ============ BOOK ============ -->
+<div id="s-book" class="hidden">
+<div class="wrap">
+  <header class="top"><div class="brand">مذكرة التاريخ — أولى ثانوي</div><a class="btn small ghost" href="#" onclick="show('home');return false">الرئيسية</a></header>
+  <div class="status ok" style="text-align:right;margin:4px 0 10px">المذكرة اتفتحت على الموبايل ده ✓</div>
+  <iframe id="bookFrame" title="مذكرة التاريخ كاملة"></iframe>
+  <a class="btn primary" id="dlBtn" href="#" download="مذكرة-التاريخ-أولى-ثانوي.pdf">حمّل المذكرة PDF</a>
+  <div class="note">المذكرة محفوظة على الموبايل ده ومش هتطلب الكود تاني. لو مسحت بيانات المتصفح هتحتاج الكود تاني — احتفظ بيه.</div>
+</div>
+</div>
+
+<script>
+const WA = '201281026339';
+const PREVIEW = true; // يتحوّل false لما المحتوى الكامل يتحمّل
+const TOTAL_PAGES = 154, SAMPLE_PAGES = 16;
+const AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+const ar = n => String(n).split('').map(c => AR[+c] ?? c).join('');
+
+document.getElementById('previewBanner').classList.toggle('hidden', !PREVIEW);
+const waText = encodeURIComponent('عايز مذكرة التاريخ أولى ثانوي — حوّلت فودافون كاش وبعتلك رقم العملية');
+document.getElementById('waHome').href = 'https://wa.me/' + WA + '?text=' + waText;
+document.getElementById('waPay').href = 'https://wa.me/' + WA + '?text=' + waText;
+document.getElementById('waHelp').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('الكود ما وصلنيش — ده رقم عملية فودافون كاش بتاعي: ');
+
+const INDEX = [
+  {u:'الوحدة الأولى: مدخل لدراسة حضارة مصر والعالم القديم', lessons:[
+    ['الحضارة والتاريخ', 9], ['مصادر دراسة الحضارات', 18], ['عوامل قيام الحضارات', 29], ['خلاصة الوحدة الأولى', 38]]},
+  {u:'الوحدة الثانية: حضارة مصر القديمة (الفرعونية)', lessons:[
+    ['ملامح من تاريخ مصر القديمة (الأسرات والدول والعصور)', 41],
+    ['الحياة الاقتصادية في مصر القديمة', 50],
+    ['الحياة السياسية والإدارية في مصر القديمة', 60],
+    ['الحياة الاجتماعية في مصر القديمة', 70],
+    ['الحياة الدينية في مصر القديمة', 78],
+    ['الحياة الثقافية والفكرية في مصر القديمة', 86],
+    ['خلاصة الوحدة الثانية', 94]]},
+  {u:'التدريب والمراجعة', lessons:[
+    ['بطاقات المراجعة السريعة (٩ بطاقات)', 96],
+    ['بنك الأسئلة: ٧٢ سؤالًا بإجاباتها', 106],
+    ['امتحانات الوحدتين (بوقت)', 124],
+    ['نموذجان لامتحان شامل', 130],
+    ['المراجعة النهائية', 137],
+    ['جدول التواريخ الحاسمة وجدول المقارنات', 140],
+    ['ملحق الأعلام والمراجع', 149]]}
+];
+const LOCK = '<svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
+(function renderIndex(){
+  const box = document.getElementById('index');
+  box.innerHTML = INDEX.map(g => '<div class="unit"><div class="uh"><b>' + g.u + '</b><span>' + ar(g.lessons.length) + ' بنود</span></div>' +
+    g.lessons.map(l => '<div class="lesson"><span class="lock">' + LOCK + '</span><div class="t">' + l[0] + '</div><div class="p">ص ' + ar(l[1]) + '</div></div>').join('') + '</div>').join('');
+})();
+
+function show(name){
+  ['home','reader','pay','unlock','book'].forEach(k => document.getElementById('s-' + k).classList.toggle('hidden', k !== name));
+  window.scrollTo(0,0);
+}
+
+/* ---------- sample reader (one binary file, split in the browser) ---------- */
+let pages = [], cur = 0, loadingSample = null;
+async function loadSample(){
+  if (pages.length) return pages;
+  if (loadingSample) return loadingSample;
+  loadingSample = (async () => {
+    const buf = await (await fetch('sample.bin', {cache:'force-cache'})).arrayBuffer();
+    const dv = new DataView(buf);
+    const magic = new TextDecoder().decode(new Uint8Array(buf, 0, 4));
+    if (magic !== 'MSMP') throw new Error('sample format');
+    const idxLen = dv.getUint32(4, true);
+    const idx = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 8, idxLen)));
+    const base = 8 + idxLen;
+    pages = idx.map(p => URL.createObjectURL(new Blob([new Uint8Array(buf, base + p.o, p.l)], {type:'image/jpeg'})));
+    return pages;
+  })();
+  return loadingSample;
+}
+async function openReader(){
+  show('reader');
+  document.getElementById('pgImg').style.opacity = .3;
+  try { await loadSample(); cur = 0; paint(); }
+  catch(e){ document.getElementById('readerNote').textContent = 'العينة محتاجة إنترنت. جرّب تاني.'; }
+}
+function paint(){
+  const img = document.getElementById('pgImg');
+  img.style.opacity = 1;
+  img.src = pages[cur];
+  document.getElementById('pgLabel').textContent = 'صفحة ' + ar(cur + 1) + ' من ' + ar(pages.length);
+  document.getElementById('progBar').style.width = ((cur + 1) / pages.length * 100) + '%';
+  document.getElementById('prevBtn').disabled = cur === 0;
+  document.getElementById('prevBtn').style.opacity = cur === 0 ? .4 : 1;
+  document.getElementById('nextBtn').textContent = cur === pages.length - 1 ? 'اشتري المذكرة' : 'التالي';
+  if (cur === 7) document.getElementById('readerNote').textContent = 'باقي الدروس بنفس الطريقة — نفس الشرح، الخريطة الذهنية، والتدريب في آخر كل درس.';
+  window.scrollTo(0,0);
+}
+function step(d){
+  if (d > 0 && cur === pages.length - 1) return show('pay');
+  cur = Math.max(0, Math.min(pages.length - 1, cur + d));
+  paint();
+}
+
+/* ---------- unlock ---------- */
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64e = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+async function sha256hex(s){
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+async function kekFrom(code, salt, iter){
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2', salt, iterations:iter, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+}
+async function dekFromCode(raw){
+  const code = raw.toUpperCase().replace(/[^A-Z0-9]/g, '');
+  if (code.length < 8) throw new Error('short');
+  const idx = await (await fetch('codes.json', {cache:'no-store'})).json();
+  const h = (await sha256hex(code)).slice(0, 16);
+  const item = idx.items.find(i => i.h === h);
+  if (!item) throw new Error('bad');
+  const kek = await kekFrom(code, b64d(item.s), idx.iter);
+  const w = b64d(item.w);
+  return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM', iv: w.slice(0, 12)}, kek, w.slice(12)));
+}
+async function openBook(dekRaw){
+  const dek = await crypto.subtle.importKey('raw', dekRaw, 'AES-GCM', false, ['decrypt']);
+  const enc = new Uint8Array(await (await fetch('memo.enc', {cache:'no-store'})).arrayBuffer());
+  const pdf = await crypto.subtle.decrypt({name:'AES-GCM', iv: enc.slice(0, 12)}, dek, enc.slice(12));
+  const url = URL.createObjectURL(new Blob([pdf], {type:'application/pdf'}));
+  document.getElementById('bookFrame').src = url;
+  document.getElementById('dlBtn').href = url;
+  show('book');
+}
+async function doUnlock(){
+  const btn = document.getElementById('unlockBtn'), st = document.getElementById('unlockStatus');
+  const val = document.getElementById('codeInput').value || '';
+  btn.disabled = true; st.className = 'status'; st.textContent = 'بنتأكد من الكود…';
+  try {
+    const dekRaw = await dekFromCode(val);
+    localStorage.setItem('memoKey', b64e(dekRaw));
+    await openBook(dekRaw);
+    st.className = 'status ok'; st.textContent = '';
+  } catch (e) {
+    st.className = 'status err';
+    st.textContent = e.message === 'bad' || e.message === 'short'
+      ? 'الكود غير صحيح. تأكد من الحروف والأرقام وحاول تاني، أو ابعتلنا صورة الكود على واتساب.'
+      : 'حصلت مشكلة في التحميل. اتأكد من الإنترنت وجرّب تاني.';
+  } finally { btn.disabled = false; }
+}
+(function boot(){
+  const saved = localStorage.getItem('memoKey');
+  if (saved) {
+    const b = document.createElement('button');
+    b.className = 'btn primary';
+    b.textContent = 'المذكرة مفتوحة — افتحها';
+    b.onclick = async () => { try { await openBook(b64d(saved)); } catch(e){ localStorage.removeItem('memoKey'); show('unlock'); } };
+    document.querySelector('.pricebox').appendChild(b);
+  }
+  const ci = document.getElementById('codeInput');
+  ci.addEventListener('keydown', e => { if (e.key === 'Enter') doUnlock(); });
+})();
+</script>
+</body>
+</html>
